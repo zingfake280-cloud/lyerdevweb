@@ -231,7 +231,10 @@
         document.addEventListener('DOMContentLoaded', () => {
             const DATA_JSON_URL = './data.json';
 
-            const DEFAULT_DATA = {};
+            const DEFAULT_DATA = {
+              portofolio: [],
+              progress: []
+            };
 
             let state = JSON.parse(JSON.stringify(DEFAULT_DATA));
             let activeTab = 'portfolio';
