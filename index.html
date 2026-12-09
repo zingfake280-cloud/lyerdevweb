@@ -232,8 +232,58 @@
             const DATA_JSON_URL = './data.json';
 
             const DEFAULT_DATA = {
-              portofolio: [],
-              progress: []
+              portfolio: [
+                    {
+                        id: 'port-1',
+                        title: 'Better Boss Bars & Damage Indicator',
+                        image: 'https://placehold.co/640x360/0f172a/10b981?text=Boss+Bars+%26+Damage+HUD',
+                        version: '1.21.50+',
+                        tags: ['JSON UI', 'Script API', 'Combat'],
+                        desc: 'Menampilkan angka damage melayang secara real-time, indikator ketahanan elemen, serta tampilan custom boss health bar yang ringan di perangkat mobile.',
+                        linkLabel: 'Download on CurseForge',
+                        linkUrl: 'https://www.curseforge.com/minecraft-bedrock'
+                    },
+                    {
+                        id: 'port-2',
+                        title: 'Dynamic Waystones & Warp Stones',
+                        image: 'https://placehold.co/640x360/0f172a/06b6d4?text=Dynamic+Waystones+MCBE',
+                        version: '1.21.50+',
+                        tags: ['Utility', 'Custom Blocks', 'Multiplayer'],
+                        desc: 'Sistem teleportasi antar biome dengan animasi partikel, manajemen nama waypoint berbasis UI Form, serta pengaturan biaya XP yang dapat dikustomisasi.',
+                        linkLabel: 'Download on CurseForge',
+                        linkUrl: 'https://www.curseforge.com/minecraft-bedrock'
+                    },
+                    {
+                        id: 'port-3',
+                        title: 'VeinMiner & TreeCapitator Reborn',
+                        image: 'https://placehold.co/640x360/0f172a/34d399?text=VeinMiner+Reborn',
+                        version: '1.21.40+',
+                        tags: ['Survival', 'QoL', 'Script API'],
+                        desc: 'Menambang seluruh urat ore dan menebang pohon secara instan saat berjongkok (sneak), lengkap dengan perhitungan durability dan enchantment Fortune/Silk Touch.',
+                        linkLabel: 'Download on CurseForge',
+                        linkUrl: 'https://www.curseforge.com/minecraft-bedrock'
+                    }
+                ],
+                progress: [
+                    {
+                        id: 'prog-1',
+                        title: 'Aetherial Relics & Custom Enchantments',
+                        image: 'https://placehold.co/640x360/0f172a/06b6d4?text=Aetherial+Relics+WIP',
+                        status: 'In Progress',
+                        version: '1.21.50+',
+                        percent: 72,
+                        notes: 'Selesai membuat 14 artefak pasif dan meja altar kustom. Saat ini sedang menyempurnakan efek partikel skill aktif dan balancing drop rate di dungeon.'
+                    },
+                    {
+                        id: 'prog-2',
+                        title: 'Smart Storage Network & Item Pipes',
+                        image: 'https://placehold.co/640x360/0f172a/10b981?text=Smart+Storage+Network',
+                        status: 'Testing',
+                        version: '1.21.50+',
+                        percent: 90,
+                        notes: 'Sistem terminal pencarian item dan penyortiran otomatis sudah berjalan stabil. Tahap uji coba performa pada server multiplayer dengan 10+ pemain.'
+                    }
+                ]
             };
 
             let state = JSON.parse(JSON.stringify(DEFAULT_DATA));
